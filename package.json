@@ -36,7 +36,7 @@
         "eslint": "8.24.0",
         "eslint-config-nodemailer": "1.2.0",
         "eslint-config-prettier": "8.5.0",
-        "js-yaml": "4.1.0",
+        "js-yaml": "4.1.1",
         "license-report": "6.1.0",
         "marked": "0.7.0",
         "marked-man": "0.7.0",
